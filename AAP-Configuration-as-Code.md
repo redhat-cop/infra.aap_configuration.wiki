@@ -1,3 +1,5 @@
+The AAP Configuration as Code Working group provides a number of collections focus on configuring the Ansible Automation Platform. 
+
 ## [redhat_cop.controller_configuration](https://galaxy.ansible.com/redhat_cop/controller_configuration)
 
 [![GitHub redhat_cop.controller_configuration issues](https://img.shields.io/github/issues/redhat-cop/controller_configuration.svg)](https://github.com/redhat-cop/controller_configuration/issues?q=is:open+is:issue)
