@@ -13,7 +13,7 @@
 [![GitHub redhat_cop.ee_utilities issues](https://img.shields.io/github/issues/redhat-cop/ee_utilities.svg)](https://github.com/redhat-cop/ee_utilities/issues?q=is:open+is:issue)
 [![GitHub redhat_cop.ee_utilities PRs](https://img.shields.io/github/issues-pr/ansible-collections/community.vmware.svg)](https://github.com/redhat-cop/ee_utilities/issues?q=is:open+is:pr)
 
-## [redhat_cop.aap_utilities ](https://galaxy.ansible.com/redhat_cop/aap_utilities )
+## [redhat_cop.aap_utilities](https://galaxy.ansible.com/redhat_cop/aap_utilities)
 
-[![GitHub redhat_cop.aap_utilities  issues](https://img.shields.io/github/issues/redhat-cop/aap_utilities .svg)](https://github.com/redhat-cop/aap_utilities /issues?q=is:open+is:issue)
-[![GitHub redhat_cop.aap_utilities  PRs](https://img.shields.io/github/issues-pr/ansible-collections/community.vmware.svg)](https://github.com/redhat-cop/aap_utilities /issues?q=is:open+is:pr)
+[![GitHub redhat_cop.aap_utilities issues](https://img.shields.io/github/issues/redhat-cop/aap_utilities.svg)](https://github.com/redhat-cop/aap_utilities/issues?q=is:open+is:issue)
+[![GitHub redhat_cop.aap_utilities PRs](https://img.shields.io/github/issues-pr/ansible-collections/community.vmware.svg)](https://github.com/redhat-cop/aap_utilities/issues?q=is:open+is:pr)
